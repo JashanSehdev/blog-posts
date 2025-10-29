@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Blog</title>
+    <link rel="stylesheet" href="../stylesheets/create-post.css">
+    
+</head>
+<body>
+    <nav>
+        <h2>Mr.Blog</h2>
+        <a href="../index.html">back to home</a>
+    </nav>
+
+    <main>
+        <form id="send-post">
+
+            <!-- 📝 Post Fields -->
+            <input type="text" id="title" placeholder="Title" required>
+            <textarea id="small-area" placeholder="Short description" required></textarea>
+            <textarea id="big-area" placeholder="Full content" required oninput="autoResize(this)"></textarea>
+            <button type="submit">submit</button>
+            <button type="reset">reset</button>
+            <button id="cancel">Cancel</button>
+        </form>
+    </main>
+
+    <script src="../scripts/create.js"></script>
+</body>
+</html>
